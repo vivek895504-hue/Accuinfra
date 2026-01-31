@@ -1,0 +1,14 @@
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.projects .card {
+  background: #ffffff;
+  color: #000;
+  padding: 30px;
+  border-radius: 8px;
+  font-weight: 500;
+}

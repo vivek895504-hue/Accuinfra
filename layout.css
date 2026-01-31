@@ -1,0 +1,17 @@
+.nav a {
+  color: #ffffff;
+  text-decoration: none;
+  margin-left: 30px;
+  font-weight: 500;
+}
+
+.nav a:hover {
+  color: #f5b400;
+}
+.section {
+  padding: 100px 80px;
+}
+
+.section h2 {
+  margin-bottom: 30px;
+}

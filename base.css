@@ -1,0 +1,22 @@
+:root {
+  --primary: #0a1f44;
+  --accent: #f5b400;
+  --light: #ffffff;
+  --dark: #111;
+  --font: 'Segoe UI', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+body {
+  background: #0a1f44;
+  color: white;
+}
+body {
+  padding-top: 90px;
+}
